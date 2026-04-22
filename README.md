@@ -1,0 +1,1 @@
+# EduCore-college-management-system
